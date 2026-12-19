@@ -42,3 +42,19 @@ This failure is intentional and demonstrates screenshot capture on test failure.
 SUBMISSION
 Submit the three Python scripts, the generated PNG files, and terminal screenshots/output showing the saved file names.
 Do not submit a claimed test result unless you actually ran the script.
+
+
+
+STQA_Lab06/
+│
+├── exercise1_browser_screenshots.py
+├── exercise2_element_screenshot.py
+├── exercise3_failure_screenshot.py
+│
+└── screenshots/
+    ├── wikipedia.png
+    ├── python.png
+    ├── selenium.png
+    ├── saucedemo_header.png
+    ├── selenium_screenshot_bytes.png
+    └── failure_TIMESTAMP.png
